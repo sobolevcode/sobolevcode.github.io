@@ -1,9 +1,9 @@
 {
     "paging": {
         "page": 1,
-        "count": 2,
+        "count": 3,
         "maxPage": 1,
-        "itemsTotal": 2
+        "itemsTotal": 3
     },
     "packages": [
         {
@@ -51,6 +51,29 @@
             "pool": "main",
             "shortDescription": "Облегчённый VPN-клиент для webOS 3.5–3.9",
             "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_proxytune_og.html"
+        },
+        {
+            "id": "com.radiohub.player",
+            "title": "Radiohub",
+            "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/radiohub/iconapp.png",
+            "manifest": {
+                "id": "com.radiohub.player",
+                "version": "1.0.0",
+                "type": "web",
+                "title": "RadioHub",
+                "appDescription": "Удобный онлайн-радиоплеер для телевизоров LG на базе webOS.",
+                "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/radiohub/iconapp.png",
+                "sourceUrl": "https://t.me/sobolevcode",
+                "rootRequired": false,
+                "ipkUrl": "https://github.com/sobolevcode/Radiohub/releases/download/ver1.0.0/com.radiohub.player_1.0.0_all.ipk",
+                "ipkHash": {
+                    "sha256": "603c5167641165fc8c83fe4e48cb96c2c49480b170872aaaab35761b6b5a0f90"
+                },
+                "ipkSize": 41332
+            },
+            "pool": "main",
+            "shortDescription": "Онлайн-радио для webOS",
+            "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_radiohub.html"
         }
     ]
 }
