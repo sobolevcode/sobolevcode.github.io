@@ -12,18 +12,18 @@
             "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/icon.png",
             "manifest": {
                 "id": "com.proxytune",
-                "version": "2.5.1",
+                "version": "2.5.2",
                 "type": "web",
                 "title": "ProxyTune",
                 "appDescription": "Универсальный клиент для webOS. Поддержка подписок, JSON-конфигураций и современных протоколов. Удобное управление со смартфона, поддержка webOS 4+ и новейших моделей ТВ.",
                 "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/icon.png",
                 "sourceUrl": "https://t.me/sobolevcode",
                 "rootRequired": true,
-                "ipkUrl": "https://github.com/sobolevcode/ProxyTune/releases/download/v2.5.1/com.proxytune_2.5.1_all.ipk",
+                "ipkUrl": "https://github.com/sobolevcode/ProxyTune/releases/download/v2.5.2/com.proxytune_2.5.2_all.ipk",
                 "ipkHash": {
-                    "sha256": "1140234c48df3fa053b965a59df88d179ee6cd332d95523bc8ecc7c16a565514"
+                    "sha256": "235a4610608fe6106429ee161448573f54a3172ba54f6d9a49d5e26b5a4b5a54"
                 },
-                "ipkSize": 34172572
+                "ipkSize": 18589850
             },
             "pool": "main",
             "shortDescription": "Менеджер прокси-протоколов для webOS",
