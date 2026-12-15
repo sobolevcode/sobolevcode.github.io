@@ -81,18 +81,18 @@
             "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/radiohub/iconapp.png",
             "manifest": {
                 "id": "com.radiohub.player",
-                "version": "1.0.0",
+                "version": "1.0.1",
                 "type": "web",
                 "title": "RadioHub",
                 "appDescription": "Удобный онлайн-радиоплеер для телевизоров LG на базе webOS.",
                 "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/radiohub/iconapp.png",
                 "sourceUrl": "https://t.me/sobolevcode",
                 "rootRequired": false,
-                "ipkUrl": "https://github.com/sobolevcode/Radiohub/releases/download/ver1.0.0/com.radiohub.player_1.0.0_all.ipk",
+                "ipkUrl": "https://github.com/sobolevcode/Radiohub/releases/download/ver1.0.1/com.radiohub.player_1.0.1_all.ipk",
                 "ipkHash": {
-                    "sha256": "603c5167641165fc8c83fe4e48cb96c2c49480b170872aaaab35761b6b5a0f90"
+                    "sha256": "b8eec26e066dd5436d28a92fbfffa68d8f40591c11ea8b409f40d97c472c5534"
                 },
-                "ipkSize": 41332
+                "ipkSize": 42658
             },
             "pool": "main",
             "shortDescription": "Онлайн-радио для webOS",
