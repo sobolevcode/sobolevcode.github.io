@@ -1,9 +1,9 @@
 {
     "paging": {
         "page": 1,
-        "count": 4,
+        "count": 3,
         "maxPage": 1,
-        "itemsTotal": 4
+        "itemsTotal": 3
     },
     "packages": [
         {
@@ -15,7 +15,7 @@
                 "version": "2.6.2",
                 "type": "web",
                 "title": "ProxyTune",
-                "appDescription": "Универсальный клиент для webOS. Поддержка подписок, JSON-конфигураций и современных протоколов. Удобное управление со смартфона, поддержка webOS 4+ и новейших моделей ТВ.",
+                "appDescription": "Универсальный клиент для webOS. Поддержка подписок, JSON-конфигураций и современных протоколов. Удобное управление со смартфона, поддержка webOS 3.4+ и новейших моделей ТВ.",
                 "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/icon.png",
                 "sourceUrl": "https://t.me/sobolevcode",
                 "rootRequired": true,
@@ -28,29 +28,6 @@
             "pool": "main",
             "shortDescription": "Менеджер прокси-протоколов для webOS",
             "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_proxytune.html"
-        },
-        {
-            "id": "com.proxytune.og",
-            "title": "ProxyTune OG",
-            "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/proxytune_og/icon.png",
-            "manifest": {
-                "id": "com.proxytune.og",
-                "version": "1.0.0",
-                "type": "web",
-                "title": "ProxyTune OG",
-                "appDescription": "Облегчённая сборка для старых телевизоров LG на базе webOS 3.5–3.9 (32-bit ARM). Поддержка AmneziaWG, VLESS, Trojan, Shadowsocks, SOCKS5, подписок и JSON-конфигураций. Управление со смартфона по порту 8889.",
-                "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/proxytune_og/icon.png",
-                "sourceUrl": "https://t.me/sobolevcode",
-                "rootRequired": true,
-                "ipkUrl": "https://github.com/sobolevcode/ProxyTune-OG/releases/download/v1.0.0/com.proxytune.og_1.0.0_all.ipk",
-                "ipkHash": {
-                    "sha256": "1c7f9a4a38cb58c4e35dfaf6538af6aa25c6f34977ab183ea8b0778b0c3ddf0d"
-                },
-                "ipkSize": 18580788
-            },
-            "pool": "main",
-            "shortDescription": "Облегчённый VPN-клиент для webOS 3.5–3.9",
-            "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_proxytune_og.html"
         },
         {
             "id": "com.proxytune.sniffer",
