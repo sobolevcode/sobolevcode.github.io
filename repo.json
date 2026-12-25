@@ -35,18 +35,18 @@
             "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/sniffer/icon_s.png",
             "manifest": {
                 "id": "com.proxytune.sniffer",
-                "version": "1.0.1",
+                "version": "1.0.2",
                 "type": "web",
                 "title": "ProxyTune Domain Sniffer",
                 "appDescription": "Утилита для LG webOS (с Root-правами): перехватывает домены запущенных приложений и отправляет их в список исключений ProxyTune (v2.5.1+) в один клик для работы мимо VPN.",
                 "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/sniffer/icon_s.png",
                 "sourceUrl": "https://t.me/sobolevcode",
                 "rootRequired": true,
-                "ipkUrl": "https://github.com/sobolevcode/ProxyTune-Domain-Sniffer/releases/download/v1.0.1/com.proxytune.sniffer_1.0.1_all.ipk",
+                "ipkUrl": "https://github.com/sobolevcode/ProxyTune-Domain-Sniffer/releases/download/v1.0.1/com.proxytune.sniffer_1.0.2_all.ipk",
                 "ipkHash": {
-                    "sha256": "59fe2b509d0ae4bab34c30d42c3800a17216094d7dc70aebbe3a93adc4c2f9dd"
+                    "sha256": "f15bbf19c162e6339f69a4f613e715a65ee107e895065094ca85d0eae1558817"
                 },
-                "ipkSize": 27490
+                "ipkSize": 28954
             },
             "pool": "main",
             "shortDescription": "Поиск доменов приложений для ProxyTune",
