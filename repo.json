@@ -50,6 +50,7 @@
       },
       "pool": "main",
       "shortDescription": "DPI Bypass для webOS"
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_splitroute.html"
     },
     {
       "id": "com.proxytune.sniffer",
