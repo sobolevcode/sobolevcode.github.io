@@ -1,79 +1,101 @@
 {
-    "paging": {
-        "page": 1,
-        "count": 3,
-        "maxPage": 1,
-        "itemsTotal": 3
+  "paging": {
+    "page": 1,
+    "count": 4,
+    "maxPage": 1,
+    "itemsTotal": 4
+  },
+  "packages": [
+    {
+      "id": "com.proxytune",
+      "title": "ProxyTune",
+      "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/icon.png",
+      "manifest": {
+        "id": "com.proxytune",
+        "version": "2.6.3",
+        "type": "web",
+        "title": "ProxyTune",
+        "appDescription": "Универсальный клиент для webOS. Поддержка подписок, JSON-конфигураций и современных протоколов. Удобное управление со смартфона, поддержка webOS 3.4+ и новейших моделей ТВ.",
+        "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/icon.png",
+        "sourceUrl": "https://t.me/sobolevcode",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/sobolevcode/ProxyTune/releases/download/v2.6.3/com.proxytune_2.6.3_all.ipk",
+        "ipkHash": {
+          "sha256": "118562adaf4aded7474fa8d8b271fde5e497a5f9a6f3a7d455b51f84e7d86059"
+        },
+        "ipkSize": 17356558
+      },
+      "pool": "main",
+      "shortDescription": "Менеджер прокси-протоколов для webOS",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_proxytune.html"
     },
-    "packages": [
-        {
-            "id": "com.proxytune",
-            "title": "ProxyTune",
-            "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/icon.png",
-            "manifest": {
-                "id": "com.proxytune",
-                "version": "2.6.3",
-                "type": "web",
-                "title": "ProxyTune",
-                "appDescription": "Универсальный клиент для webOS. Поддержка подписок, JSON-конфигураций и современных протоколов. Удобное управление со смартфона, поддержка webOS 3.4+ и новейших моделей ТВ.",
-                "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/icon.png",
-                "sourceUrl": "https://t.me/sobolevcode",
-                "rootRequired": true,
-                "ipkUrl": "https://github.com/sobolevcode/ProxyTune/releases/download/v2.6.3/com.proxytune_2.6.3_all.ipk",
-                "ipkHash": {
-                    "sha256": "118562adaf4aded7474fa8d8b271fde5e497a5f9a6f3a7d455b51f84e7d86059"
-                },
-                "ipkSize": 17356558
-            },
-            "pool": "main",
-            "shortDescription": "Менеджер прокси-протоколов для webOS",
-            "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_proxytune.html"
+    {
+      "id": "com.splitroute",
+      "title": "SplitRoute",
+      "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/splitroute/Split_Route_DPI_Bypass_transparent%20(1).png",
+      "manifest": {
+        "id": "com.splitroute",
+        "version": "1.0.0",
+        "type": "web",
+        "title": "SplitRoute",
+        "appDescription": "DPI Bypass для webOS.",
+        "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/splitroute/Split_Route_DPI_Bypass_transparent%20(1).png",
+        "sourceUrl": "https://t.me/sobolevcode",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/sobolevcode/SplitRoute/releases/download/v1.0.0/com.splitroute_1.0.0_all.ipk",
+        "ipkHash": {
+          "sha256": "1b3584948ddda996bc9d51216e448c5303e39401628e9ff554d3047e29f420d6"
         },
-        {
-            "id": "com.proxytune.sniffer",
-            "title": "ProxyTune Domain Sniffer",
-            "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/sniffer/icon_s.png",
-            "manifest": {
-                "id": "com.proxytune.sniffer",
-                "version": "1.0.2",
-                "type": "web",
-                "title": "ProxyTune Domain Sniffer",
-                "appDescription": "Утилита для LG webOS (с Root-правами): перехватывает домены запущенных приложений и отправляет их в список исключений ProxyTune (v2.5.1+) в один клик для работы мимо VPN.",
-                "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/sniffer/icon_s.png",
-                "sourceUrl": "https://t.me/sobolevcode",
-                "rootRequired": true,
-                "ipkUrl": "https://github.com/sobolevcode/ProxyTune-Domain-Sniffer/releases/download/v1.0.1/com.proxytune.sniffer_1.0.2_all.ipk",
-                "ipkHash": {
-                    "sha256": "f15bbf19c162e6339f69a4f613e715a65ee107e895065094ca85d0eae1558817"
-                },
-                "ipkSize": 28954
-            },
-            "pool": "main",
-            "shortDescription": "Поиск доменов приложений для ProxyTune",
-            "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_sniffer.html"
+        "ipkSize": 18370044
+      },
+      "pool": "main",
+      "shortDescription": "DPI Bypass для webOS"
+    },
+    {
+      "id": "com.proxytune.sniffer",
+      "title": "ProxyTune Domain Sniffer",
+      "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/sniffer/icon_s.png",
+      "manifest": {
+        "id": "com.proxytune.sniffer",
+        "version": "1.0.2",
+        "type": "web",
+        "title": "ProxyTune Domain Sniffer",
+        "appDescription": "Утилита для LG webOS (с Root-правами): перехватывает домены запущенных приложений и отправляет их в список исключений ProxyTune (v2.5.1+) в один клик для работы мимо VPN.",
+        "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/sniffer/icon_s.png",
+        "sourceUrl": "https://t.me/sobolevcode",
+        "rootRequired": true,
+        "ipkUrl": "https://github.com/sobolevcode/ProxyTune-Domain-Sniffer/releases/download/v1.0.1/com.proxytune.sniffer_1.0.2_all.ipk",
+        "ipkHash": {
+          "sha256": "f15bbf19c162e6339f69a4f613e715a65ee107e895065094ca85d0eae1558817"
         },
-        {
-            "id": "com.radiohub.player",
-            "title": "Radiohub",
-            "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/radiohub/iconapp.png",
-            "manifest": {
-                "id": "com.radiohub.player",
-                "version": "1.0.1",
-                "type": "web",
-                "title": "RadioHub",
-                "appDescription": "Удобный онлайн-радиоплеер для телевизоров LG на базе webOS.",
-                "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/radiohub/iconapp.png",
-                "sourceUrl": "https://t.me/sobolevcode",
-                "rootRequired": false,
-                "ipkUrl": "https://github.com/sobolevcode/Radiohub/releases/download/ver1.0.1/com.radiohub.player_1.0.1_all.ipk",
-                "ipkHash": {
-                    "sha256": "b8eec26e066dd5436d28a92fbfffa68d8f40591c11ea8b409f40d97c472c5534"
-                },
-                "ipkSize": 42658
-            },
-            "pool": "main",
-            "shortDescription": "Онлайн-радио для webOS",
-            "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_radiohub.html"
-        }
-    ]
+        "ipkSize": 28954
+      },
+      "pool": "main",
+      "shortDescription": "Поиск доменов приложений для ProxyTune",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_sniffer.html"
+    },
+    {
+      "id": "com.radiohub.player",
+      "title": "Radiohub",
+      "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/radiohub/iconapp.png",
+      "manifest": {
+        "id": "com.radiohub.player",
+        "version": "1.0.1",
+        "type": "web",
+        "title": "RadioHub",
+        "appDescription": "Удобный онлайн-радиоплеер для телевизоров LG на базе webOS.",
+        "iconUri": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/image/radiohub/iconapp.png",
+        "sourceUrl": "https://t.me/sobolevcode",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/sobolevcode/Radiohub/releases/download/ver1.0.1/com.radiohub.player_1.0.1_all.ipk",
+        "ipkHash": {
+          "sha256": "b8eec26e066dd5436d28a92fbfffa68d8f40591c11ea8b409f40d97c472c5534"
+        },
+        "ipkSize": 42658
+      },
+      "pool": "main",
+      "shortDescription": "Онлайн-радио для webOS",
+      "fullDescriptionUrl": "https://raw.githubusercontent.com/sobolevcode/sobolevcode.github.io/refs/heads/main/description_radiohub.html"
+    }
+  ]
 }
