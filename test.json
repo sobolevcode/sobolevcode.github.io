@@ -12,18 +12,18 @@
       "iconUri": "https://githubusercontent.com",
       "manifest": {
         "id": "com.splitroute",
-        "version": "1.0.1",
+        "version": "1.0.2",
         "type": "web",
         "title": "SplitRoute",
         "appDescription": "DPI Bypass для webOS.",
         "iconUri": "https://githubusercontent.com",
         "sourceUrl": "https://t.me",
         "rootRequired": true,
-        "ipkUrl": "https://github.com/sobolevcode/SplitRoute/releases/download/v1.0.1/com.splitroute_1.0.1_all.ipk",
+        "ipkUrl": "https://github.com/sobolevcode/SplitRoute/releases/download/v1.0.2/com.splitroute_1.0.2_all.ipk",
         "ipkHash": {
-          "sha256": "20886f1442e62952d305d067ebf65444183b839b172ee8b8856a0acacba1052c"
+          "sha256": "6d6490402b499239049ab262aa97c12e5655dd3515ffccfce76dddb396bd66bc"
         },
-        "ipkSize": 18480372
+        "ipkSize": 18480626
       },
       "pool": "main",
       "shortDescription": "DPI Bypass для webOS",
